@@ -18,6 +18,21 @@
         "lineWidth": 140,
         "includes": ["**", "!**/node_modules", "!test/**", "!**/*.svg"]
     },
+    "vcs": {
+        "enabled": true,
+        "clientKind": "git",
+        "useIgnoreFile": true
+    },
+    "markdown": {
+        "formatter": {
+            "enabled": false
+        }
+    },
+    "yaml": {
+        "formatter": {
+            "enabled": false
+        }
+    },
     "javascript": {
         "formatter": {
             "quoteStyle": "double",
